@@ -1,0 +1,30 @@
+body {
+    font-family: cursive;
+    background-color: #fff7ed ;
+    color:#92400e
+}
+h1 {
+    background-color: #fde68a;
+    text-align: center;
+}
+.cl01 {
+    background-color: white;
+}
+.cl02:hover {
+    background-color: #78350f ;
+    color:yellow;
+}
+
+#footer {
+    text-align: center;
+    background-color: #78350f;
+    color: white;
+}
+#navi {
+    text-align: center;
+    background-color: #fed7aa ;
+}
+span:hover {
+    background-color: brown;
+    color:white;
+}
